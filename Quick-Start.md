@@ -20,7 +20,13 @@ You can personalize your [configuration](https://github.com/philosowaffle/peloto
 TODO
 
 ## Docker
-TODO
+
+You can find both the latest development and released images on [Docker Hub](https://hub.docker.com/repository/docker/philosowaffle/peloton-to-garmin/general).  An example docker compose file can be found [here](https://github.com/philosowaffle/peloton-to-garmin/blob/master/docker-compose.yaml).
 
 ## Source
-TODO
+
+```
+> dotnet restore
+> dotnet build
+> dotnet run ./PelotonToGarminConsole/PelotonToGarminConsole.csproj
+```
