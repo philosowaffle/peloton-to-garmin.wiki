@@ -9,7 +9,7 @@ P2G supports configuration via command line arguments, environment variables, an
 + Recommended way to provide configuration.
 ```
 
-An example configuration file is provided [here](https://github.com/philosowaffle/peloton-to-garmin/blob/master/configuration.example.json).  The config file is written in json.
+A full example configuration file is provided [here](https://github.com/philosowaffle/peloton-to-garmin/blob/master/configuration.example.json).  The config file is written in json.
 
 ### App Config
 ```
