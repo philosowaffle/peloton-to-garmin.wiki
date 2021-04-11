@@ -5,6 +5,9 @@
 1. [Source](#source)
 
 ## Windows
+```diff
+- Garmin upload is not supported yet with this installation method, but is planned.
+```
 
 P2G provides a compiled executable you can download and run on your machine.
 
@@ -17,6 +20,10 @@ For the latest stable version download the windows zip from the [latest Release]
 You can personalize your [configuration](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration) by modifying the `configuration.local.json` file found in the same directory.
 
 ## Mac
+```diff
+- Garmin upload is not supported yet with this installation method, but is planned.
+```
+
 P2G provides a compiled app you can download and run on your machine.
 
 For the latest stable version download the macos zip from the [latest Release](https://github.com/philosowaffle/peloton-to-garmin/releases).  For the latest development version download the maos zip directly from the [master branch](https://github.com/philosowaffle/peloton-to-garmin/tree/master/dist).
