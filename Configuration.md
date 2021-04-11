@@ -5,8 +5,158 @@ P2G supports configuration via command line arguments, environment variables, an
 1. [Command Line Args](#command-line-args)
 
 ## Config File
+```diff
++ Recommended way to provide configuration.
+```
 
 An example configuration file is provided [here](https://github.com/philosowaffle/peloton-to-garmin/blob/master/configuration.example.json).
+
+### App Config
+```
+{
+  "App": {
+    "OutputDirectory": "./output",
+    "WorkingDirectory": "./working",
+    "SyncHistoryDbPath": "./syncHistory.json",
+    "EnablePolling": true,
+    "PollingIntervalSeconds": 86400
+  }
+}
+```
+1. `OutputDirectory` - Where downloaded and converted files should be saved to.
+1. `WorkingDirectory` - The directory where P2G can work. When running, P2G will create and delete files and needs a dedicated directory to do that.
+1. `SyncHistoryDbPath` - The path to the `syncHistory.json` file. This is the file that saves your sync history which can be used to avoid attempting to upload duplicates.
+1. `EnablePolling` - True if you wish P2G to run continuously and poll Peloton for new workouts.
+1. `PollingIntervalSeconds` - The polling interval in seconds. Be warned, that setting this to a frequency of hourly or less may get you flagged by Peloton as a bad actor and they may reset your password.
+
+### Format Config
+```
+{
+  "Format": {
+    "Fit": true,
+    "Json": false,
+    "Tcx": false,
+    "SaveLocalCopy": false
+  }
+}
+```
+1. `Fit` - true indicates you wish a fit file to be created
+1. `Json` - true indicates you wish a json file of the raw Peloton data to be created
+1. `Tcx` - true indicates you wish a tcx file to be created
+1. `SaveLocalCopy` - true indicates that you wish these files to the [OutputDirectory](#app-config)
+
+### Peloton Config
+```
+{
+  "Peloton": {
+    "Email": "peloton@gmail.com",
+    "Password": "peloton",
+    "NumWorkoutsToDownload": 1,
+    "ExcludeWorkoutTypes": [ "meditation" ]
+  }
+}
+```
+1. `Email` - Your Peloton email used to sign in
+1. `Password` - Your Peloton password used to sign in
+1. `NumWorkoutsToDownload` - The default number of workouts to download.  As an example, if your [polling interval](#app-config) is set to hourly, then you may want to set this value to 4 or greater. This ensures if you did four 15min workouts during that hour they would all be captured.
+1. `ExcludeWorkoutTypes` - a comma separated list of workout types that you do not want P2G to download/convert/upload.  A list of workout types can be found [here](). 
+```diff
+- TODO: document workout types
+```
+
+### Garmin Config
+```
+{
+  "Garmin": {
+    "Email": "garmin@gmail.com",
+    "Password": "garmin",
+    "Upload": false,
+    "FormatToUpload": "fit"
+  }
+}
+```
+- `Email` - Your Garmin email used to sign in
+- `Password` - Your Garmin password used to sign in
+- `Upload` - true indicates you wish downloaded workouts to be automatically uploaded to Garmin for you.
+- `FormatToUpload` - `fit` or `tcx` You can only choose one format to upload.  Ensure that the format you specify here has been enabled in the [format config section](#format-config)
+
+### Observability Prometheus Config
+```
+{
+  "Observability": {
+
+    "Prometheus": {
+      "Enabled": false,
+      "Port": 4000
+    }
+  }
+}
+```
+1. `Enabled` - true indicates you wish P2G to create and serve prometheus metrics. The metrics will be served at `http://localhost:{port}/metrics`
+1. `Port` - the port that the metrics should be served on
+
+Example Prometheus scraper config:
+```
+- job_name: 'p2g'
+    scrape_interval: 60s
+    static_configs:
+      - targets: [<p2gIPaddress>:<p2gPort>]
+    tls_config:
+      insecure_skip_verify: true
+```
+
+### Observability Tracing Config
+```
+{
+  "Observability": {
+
+    "Jaeger": {
+      "Enabled": false,
+      "AgentHost": "localhost",
+      "AgentPort": 6831
+    }
+  }
+}
+```
+1. `Enabled` - true indicates P2G should collect and publish Jaeger traces
+1. `AgentHost` - the host address for your jaeger agent
+1. `AgentPort` - the port for your jaeger agent
+
+### Observability Logs Config
+```
+{
+  "Observability": {
+
+    "Serilog": {
+      "Using": [ "Serilog.Sinks.Console", "Serilog.Sinks.File", "Serilog.Sinks.Elasticsearch" ],
+      "MinimumLevel": "Debug",
+      "WriteTo": [
+        { "Name": "Console" },
+        {
+          "Name": "File",
+          "Args": {
+            "path": "./output/log.txt",
+            "rollingInterval": "Day",
+            "retainedFileCountLimit": 7
+          }
+        },
+        {
+          "Name": "Elasticsearch",
+          "Args": {
+            "nodeUris": "http://192.168.1.95:9200",
+            "indexFormat": "p2g-logs-{0:yyyy.MM.dd}"
+          }
+        }
+      ]
+    }
+  }
+}
+```
+1. `Using` - a list of sinks you would like to configure.
+1. `MinimumLevel` - `Error`, `Debug`, `Information` The minimum level to write
+1. `WriteTo` - define config for the various sinks you would like to write to
+
+More detailed information about configuring Logging can be found on the [Serilog Config Repo](https://github.com/serilog/serilog-settings-configuration#serilogsettingsconfiguration--).
 
 ## Environment Variables
 WIP
