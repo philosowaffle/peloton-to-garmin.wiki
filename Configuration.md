@@ -19,7 +19,8 @@ A full example configuration file is provided [here](https://github.com/philosow
     "WorkingDirectory": "./working",
     "SyncHistoryDbPath": "./syncHistory.json",
     "EnablePolling": true,
-    "PollingIntervalSeconds": 86400
+    "PollingIntervalSeconds": 86400,
+    "PythonAndGUploadInstalled": true
   }
 }
 ```
@@ -28,6 +29,7 @@ A full example configuration file is provided [here](https://github.com/philosow
 1. `SyncHistoryDbPath` - The path to the `syncHistory.json` file. This is the file that saves your sync history which can be used to avoid attempting to upload duplicates.
 1. `EnablePolling` - True if you wish P2G to run continuously and poll Peloton for new workouts.
 1. `PollingIntervalSeconds` - The polling interval in seconds. Be warned, that setting this to a frequency of hourly or less may get you flagged by Peloton as a bad actor and they may reset your password.
+1. `PythonAndGUploadInstalled` - Whether or not Python3 and the [garmin-uploader](https://github.com/La0/garmin-uploader) are already installed on your machine.  If you are running the Docker container, set this value to `true`. If you are running one of the pre-compiled distributions and don't know anything about python/garmin-uploader, then don't worry and set this value to `false`.
 
 ### Format Config
 ```
