@@ -45,6 +45,10 @@ You can personalize your [configuration](https://github.com/philosowaffle/peloto
 ## Source
 
 ```
+> // Install Python 3 & pip
+> cd python
+> pip install -r requirements.txt
+> cd ../
 > dotnet restore
 > dotnet build
 > dotnet run ./PelotonToGarminConsole/PelotonToGarminConsole.csproj
