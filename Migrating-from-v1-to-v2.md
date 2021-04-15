@@ -18,7 +18,27 @@ Version 2 of P2G is a complete rewrite of Version 1 into dotnet. Version 2 has f
 LogFile = peloton-to-garmin.log
 LogLevel = INFO
 ```
-1.wip
+1. This section maps to the [Observability Section](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration#observability-logs-config) in the new config and has quite a few new features for power users.  For the general use case, the below config should be sufficient.
+```
+"Observability": {
+
+    "Serilog": {
+      "Using": [ "Serilog.Sinks.Console", "Serilog.Sinks.File" ],
+      "MinimumLevel": "Information",
+      "WriteTo": [
+        { "Name": "Console" },
+        {
+          "Name": "File",
+          "Args": {
+            "path": "./peloton-to-garmin.txt",
+            "rollingInterval": "Day",
+            "retainedFileCountLimit": 7
+          }
+        }
+      ]
+    }
+  }
+```
 
 ## PELOTON Section
 ```
