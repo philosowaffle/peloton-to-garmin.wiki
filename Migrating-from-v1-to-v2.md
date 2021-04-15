@@ -12,34 +12,6 @@ Version 2 of P2G is a complete rewrite of Version 1 into dotnet. Version 2 has f
 1. In a new window, find the v2 `configuration.local.json` file and open it
 1. Below walks through section by section how they map to the new config values.  A full walkthrough of the new config and an example config can be found on the [Configuration page](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration).
 
-## LOGGER Section
-```
-[LOGGER]
-LogFile = peloton-to-garmin.log
-LogLevel = INFO
-```
-1. This section maps to the [Observability Section](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration#observability-logs-config) in the new config and has quite a few new features for power users.  For the general use case, the below config should be sufficient.
-```
-"Observability": {
-
-    "Serilog": {
-      "Using": [ "Serilog.Sinks.Console", "Serilog.Sinks.File" ],
-      "MinimumLevel": "Information",
-      "WriteTo": [
-        { "Name": "Console" },
-        {
-          "Name": "File",
-          "Args": {
-            "path": "./peloton-to-garmin.txt",
-            "rollingInterval": "Day",
-            "retainedFileCountLimit": 7
-          }
-        }
-      ]
-    }
-  }
-```
-
 ## PELOTON Section
 ```
 [PELOTON]
@@ -89,6 +61,34 @@ ArchiveByType = true
     1. RetainFiles => SaveLocalCopy
     1. SkipDownload => not supported
     1. ArchiveByType => You can individually set `Fit`, `Tcx`, `Json`, to TRUE (coupled with `"SaveLocalCopy": true`) to indicate you would like these formats saved.  But this no longer organizes the saved files by workout type.
+
+## LOGGER Section
+```
+[LOGGER]
+LogFile = peloton-to-garmin.log
+LogLevel = INFO
+```
+1. This section maps to the [Observability Section](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration#observability-logs-config) in the new config and has quite a few new features for power users.  For the general use case, the below config should be sufficient.
+```
+"Observability": {
+
+    "Serilog": {
+      "Using": [ "Serilog.Sinks.Console", "Serilog.Sinks.File" ],
+      "MinimumLevel": "Information",
+      "WriteTo": [
+        { "Name": "Console" },
+        {
+          "Name": "File",
+          "Args": {
+            "path": "./peloton-to-garmin.txt",
+            "rollingInterval": "Day",
+            "retainedFileCountLimit": 7
+          }
+        }
+      ]
+    }
+  }
+```
 ## DEBUG Section
 ```
 [DEBUG]
