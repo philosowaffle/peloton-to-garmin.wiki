@@ -10,11 +10,69 @@ Version 2 of P2G is a complete rewrite of Version 1 into dotnet. Version 2 has f
 # 3. Migrate your Config
 1. Find your original v1 `config.ini` file and open it
 1. In a new window, find the v2 `configuration.local.json` file and open it
-1. LOGGER Section
-    1. wip
-1. PELOTON Section
-1. GARMIN Section
-1. PTOG Section
-1. OUTPUT Section
-1. DEBUG Section
-1. For more detailed information about the v2 config, go [here](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration)
+1. Below walks through section by section how they map to the new config values.  A full walkthrough of the new config and an example config can be found on the [Configuration page](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration).
+
+## LOGGER Section
+```
+[LOGGER]
+LogFile = peloton-to-garmin.log
+LogLevel = INFO
+```
+1.wip
+
+## PELOTON Section
+```
+[PELOTON]
+Email = pelotonEmail@example.com
+Password = pelotonPassword
+WorkoutTypes = cycling, strength 
+```
+
+1. This section maps to the [Peloton Section](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration#peloton-config) in the new config.
+    1. Password and Email map to their respective counterparts
+    1. WorkoutTypes - In V1 this was a list of workout types to _Include_, in v2 this was changed to be a list of workouts to _Exclude_ and is mapped in the [ExcludeWorkoutTypes](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration#peloton-config) field.
+## GARMIN Section
+```
+[GARMIN]
+UploadEnabled = false
+Email = garminEmail@example.com
+Password = garminPassword
+```
+
+1. This section maps directly to the [Garmin Section](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration#garmin-config) in v2.
+1. You will additionally need to specify a `FormatToUpload` type if you set `"Upload": true`. You can read more about this on the [configuration page](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration#garmin-config).
+## PTOG Section
+```
+[PTOG]
+EnablePolling = false
+PollingIntervalSeconds = 600
+```
+
+1. This section maps to [App Section](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration#app-config) in the new config.  There are some additional new settings you will need to configure in that section as well.
+## OUTPUT Section
+```
+[OUTPUT]
+Directory = Output
+WorkingDirectory = Working
+ArchiveDirectory = Archive
+RetainFiles = true
+ArchiveFiles = true
+SkipDownload = true
+ArchiveByType = true
+```
+
+1. This section maps to two different areas of the new config.  And the behavior has changed slightly as well.
+1. [App Section](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration#app-config)
+    1. WorkingDirectory => WorkingDirectory
+    1. ArchiveDirectory => OutputDirectory
+1. [Format Section](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration#format-config)
+    1. RetainFiles => SaveLocalCopy
+    1. SkipDownload => not supported
+    1. ArchiveByType => You can individually set `Fit`, `Tcx`, `Json`, to TRUE (coupled with `"SaveLocalCopy": true`) to indicate you would like these formats saved.  But this no longer organizes the saved files by workout type.
+## DEBUG Section
+```
+[DEBUG]
+PauseOnFinish = true
+```
+
+1. Not carried forward to V2
