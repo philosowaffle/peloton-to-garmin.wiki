@@ -19,29 +19,31 @@ For the latest stable version download the windows zip from the [latest Release]
 1. Unzip the folder
 1. For configuration, find the file named `configuration.local.json`
     1. In the [App config](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration#app-config) section, set `"PythonAndGUploadInstalled": false`
-    1. Make other config changes as needed
+    1. Make other [config](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration) changes as needed
     1. Save and close the file
 1. Find the file named `PelotonToGarminConsole.exe`
 1. Double click to run it
 
-You can personalize your [configuration](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration) by modifying the `configuration.local.json` file found in the same directory.
-
 ## Source
 1. Install [Python 3](https://www.python.org/downloads/) and pip
 1. Install [dotent 5.0 runtime](https://dotnet.microsoft.com/download/dotnet/5.0/runtime)
-1. Clone this repository
-1. In the repository modify the `configuration.local.json`
-1. Set `"PythonAndGUploadInstalled": true`
-1. Open the command line
+1. Clone this repository or [download](https://github.com/philosowaffle/peloton-to-garmin/archive/master.zip) a copy and unzip it.
+1. In the folder where you placed the code, find the file named `configuration.example.json`. Make a copy of it and name the copy `configuration.local.json`.
+1. In a text editor of your choice, modify the file `configuration.local.json`
+    1. In the [App config](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration#app-config) section, set `"PythonAndGUploadInstalled": true`
+    1. Make other [config](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration) changes as needed
+    1. Save and close the file
+1. Open the command line, the below steps are one time setup
 
 ```
 > cd peloton-to-garmin
 > cd python
-> pip install -r requirements.txt
+> pip install -r requirements.txt   --Note your system may require you use pip3 instead of pip
 > cd ../
 > dotnet restore
 > dotnet build
+```
+1. Now you are ready to run the application with the following command:
+```
 > dotnet run ./PelotonToGarminConsole/PelotonToGarminConsole.csproj
 ```
-
-You can personalize your [configuration](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration) by modifying the `configuration.local.json` file.
