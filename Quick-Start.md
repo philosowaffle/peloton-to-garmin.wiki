@@ -43,9 +43,15 @@ For the latest stable version download the macos zip from the [latest Release](h
 You can personalize your [configuration](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration) by modifying the `configuration.local.json` file found in the same directory.
 
 ## Source
+1. Install [Python 3](https://www.python.org/downloads/) and pip
+1. Install [dotent 5.0 runtime](https://dotnet.microsoft.com/download/dotnet/5.0/runtime)
+1. Clone this repository
+1. In the repository modify the `configuration.local.json`
+1. Set `"PythonAndGUploadInstalled": true`
+1. Open the command line
 
 ```
-> // Install Python 3 & pip
+> cd peloton-to-garmin
 > cd python
 > pip install -r requirements.txt
 > cd ../
