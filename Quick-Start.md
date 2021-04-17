@@ -43,3 +43,5 @@ You can personalize your [configuration](https://github.com/philosowaffle/peloto
 > dotnet build
 > dotnet run ./PelotonToGarminConsole/PelotonToGarminConsole.csproj
 ```
+
+You can personalize your [configuration](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration) by modifying the `configuration.local.json` file.
