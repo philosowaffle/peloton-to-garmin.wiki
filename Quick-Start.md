@@ -1,6 +1,7 @@
 ## Table of Contents
 1. [Docker](#docker)
 1. [Windows](#windows)
+1. [Mac](#mac)
 1. [Source](#source) (Mac/Linux/Developers)
 
 ## Docker
@@ -24,10 +25,27 @@ For the latest stable version download the windows zip from the [latest Release]
 1. Find the file named `PelotonToGarminConsole.exe`
 1. Double click to run it
 
+## Mac
+1. Install [Python 3](https://www.python.org/downloads/) and pip
+1. Clone this repository or [download](https://github.com/philosowaffle/peloton-to-garmin/archive/v2.zip) a copy and unzip it.
+1. In the folder where you placed the code, find the file named `configuration.example.json`. Make a copy of it and name the copy `configuration.local.json`.
+1. In a text editor of your choice, modify the file `configuration.local.json`
+    1. In the [App config](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration#app-config) section, set `"PythonAndGUploadInstalled": true`
+    1. Make other [config](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration) changes as needed
+    1. Save and close the file
+1. Open the command line, the below steps are one time setup
+```
+> cd peloton-to-garmin
+> cd python
+> pip install -r requirements.txt   --Note your system may require you use pip3 instead of pip
+```
+1. In Finder find the application `PelotonToGarminConsole`
+1. Double click to run it
+
 ## Source
 1. Install [Python 3](https://www.python.org/downloads/) and pip
 1. Install [dotent 5.0 runtime](https://dotnet.microsoft.com/download/dotnet/5.0/runtime)
-1. Clone this repository or [download](https://github.com/philosowaffle/peloton-to-garmin/archive/master.zip) a copy and unzip it.
+1. Clone this repository or [download](https://github.com/philosowaffle/peloton-to-garmin/archive/v2.zip) a copy and unzip it.
 1. In the folder where you placed the code, find the file named `configuration.example.json`. Make a copy of it and name the copy `configuration.local.json`.
 1. In a text editor of your choice, modify the file `configuration.local.json`
     1. In the [App config](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration#app-config) section, set `"PythonAndGUploadInstalled": true`
