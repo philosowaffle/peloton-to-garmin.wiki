@@ -61,7 +61,9 @@ A full example configuration file is provided [here](https://github.com/philosow
 1. `Email` - Your Peloton email used to sign in
 1. `Password` - Your Peloton password used to sign in
 1. `NumWorkoutsToDownload` - The default number of workouts to download.  As an example, if your [polling interval](#app-config) is set to hourly, then you may want to set this value to 4 or greater. This ensures if you did four 15min workouts during that hour they would all be captured.  If you set this to 0, then the program will ask you to enter a value each time to run it.
-1. `ExcludeWorkoutTypes` - a comma separated list of workout types that you do not want P2G to download/convert/upload.  A list of workout types can be found [here](). 
+1. `ExcludeWorkoutTypes` - a comma separated list of workout types that you do not want P2G to download/convert/upload.  A list of workout types can be found [here]().  Use cases:
+    1. You take a wide variety of Peloton classes, including meditation and you want to skip uploading meditation classes.
+    1. You want to avoid double-counting activities you already track directly on a Garmin device, such as outdoor running workouts.
 ```diff
 - TODO: document workout types
 ```
