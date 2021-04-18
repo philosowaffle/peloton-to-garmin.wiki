@@ -9,7 +9,7 @@
 + The preferred installation method.
 ```
 
-You can find both the latest development and released images on [Docker Hub](https://hub.docker.com/r/philosowaffle/peloton-to-garmin).  An example docker compose file can be found [here](https://github.com/philosowaffle/peloton-to-garmin/blob/master/docker-compose.yaml). You can personalize your [configuration](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration) by modifying the `configuration.local.json` file.
+You can find both the latest development and released images on [Docker Hub](https://hub.docker.com/r/philosowaffle/peloton-to-garmin).  An example docker compose file can be found [here](https://github.com/philosowaffle/peloton-to-garmin/blob/v2/docker-compose.yaml). You can personalize your [configuration](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration) by modifying the `configuration.local.json` file.
 
 ## Windows
 
