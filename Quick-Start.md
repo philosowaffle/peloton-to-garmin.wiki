@@ -22,7 +22,7 @@ Folders will be created for `output` and `working`. `working` is where P2G works
 
 P2G provides a compiled executable you can download and run on your machine.
 
-For the latest stable version download the windows zip from the [latest Release](https://github.com/philosowaffle/peloton-to-garmin/releases).  For the latest development version download the windows zip directly from the [master branch](https://github.com/philosowaffle/peloton-to-garmin/tree/master/dist).
+For the latest stable version download the windows zip from the [latest Release](https://github.com/philosowaffle/peloton-to-garmin/releases).  For the latest development version download the windows zip directly from the [v2 branch](https://github.com/philosowaffle/peloton-to-garmin/tree/v2/dist).
 
 1. Unzip the folder
 1. For configuration, find the file named `configuration.local.json`
