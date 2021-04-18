@@ -11,6 +11,13 @@
 
 You can find both the latest development and released images on [Docker Hub](https://hub.docker.com/r/philosowaffle/peloton-to-garmin).  An example docker compose file can be found [here](https://github.com/philosowaffle/peloton-to-garmin/blob/v2/docker-compose.yaml). You can personalize your [configuration](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration) by modifying the `configuration.local.json` file.
 
+1. Create a docker-compose.yaml that matches the [example](https://github.com/philosowaffle/peloton-to-garmin/blob/v2/docker-compose.yaml)
+1. In the same directory create a `configuration.local.json` file that matches the [example config](https://github.com/philosowaffle/peloton-to-garmin/blob/v2/configuration.example.json)
+1. Make additional changes to the config as needed
+1. `docker compose up -d`
+
+Folders will be created for `output` and `working`. `working` is where P2G works and you will see it writing and deleting files there as needed.  `output` is where any workouts you ask P2G to save will be written.  The log file can also be found here.
+
 ## Windows
 
 P2G provides a compiled executable you can download and run on your machine.
