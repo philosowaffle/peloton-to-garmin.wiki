@@ -1,8 +1,16 @@
 P2G supports configuration via command line arguments, environment variables, and local config file.  By default, P2G looks for a file named `configuration.local.json` in the same directory where it is run.  
 
+1. [Quick Start](#quick-start)
 1. [Config File](#config-file)
 1. [Environment Variables](#environment-variables)
 1. [Command Line Args](#command-line-args)
+
+## Quick Start
+
+1. Modify your `configuratin.local.json` so that it matches the [example](https://github.com/philosowaffle/peloton-to-garmin/blob/v2/configuration.example.json)
+1. In the `App` section set `"EnablePolling": false,`
+1. In the `Peloton` section set your peloton email and password
+1. If you wish to upload to Garmin then in the `Garmin` section set your email/password and set `"Upload": true,`
 
 ## Config File
 ```diff
