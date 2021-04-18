@@ -1,8 +1,13 @@
 # Table of Contents
+1. [Docker syncHistory.json missing](#docker-syncHistory.json-missing)
 1. [My config file is not working](#my-config-file-is-not-working)
 
 
+
 ***
+# Docker syncHistory.json missing
+1. By default the `syncHistory.json` file is written to `/app/syncHistory.json` in the container.  
+1. If you wish to have access to this file so that you can modify it, then in your `configuration.local.json` [App](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration#app-config) section set `"SyncHistoryDbPath": "./output/syncHistory.json"`.  If the file does not exist in this location, it will be created on first run.
 # My config file is not working
 1. Windows/Mac Executable - Ensure you config is saved in a file named `configuration.local.json` that is in the same directory as the executable.
 1. Docker - Ensure you are correctly passing in a config file named `configuration.local.json`
