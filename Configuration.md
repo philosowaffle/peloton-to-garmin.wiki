@@ -17,7 +17,9 @@ P2G supports configuration via command line arguments, environment variables, an
 + Recommended way to provide configuration.
 ```
 
-A full example configuration file is provided [here](https://github.com/philosowaffle/peloton-to-garmin/blob/v2/configuration.example.json).  The config file is written in json.
+A full example configuration file is provided [here](https://github.com/philosowaffle/peloton-to-garmin/blob/v2/configuration.example.json).  The config file is written in json.  The configuration file supports live updates, meaning if you have P2G configured to poll Peloton then you can make changes to the config file without having to restart P2G. The only exceptions are:
+1. Changes to `PollingIntervalSeconds` will not take effect until the current poll cycle has completed.
+1. Changes to the `Observability` section still requires a restart of P2G.
 
 ### App Config
 ```
