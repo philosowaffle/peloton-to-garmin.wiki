@@ -48,7 +48,9 @@ A full example configuration file is provided [here](https://github.com/philosow
     "Fit": true,
     "Json": false,
     "Tcx": false,
-    "SaveLocalCopy": false
+    "SaveLocalCopy": false,
+    "IncldudeTimeInHRZones": false,
+    "IncludeTimeInPowerZones": false
   }
 }
 ```
@@ -56,6 +58,8 @@ A full example configuration file is provided [here](https://github.com/philosow
 1. `Json` - true indicates you wish a json file of the raw Peloton data to be created
 1. `Tcx` - true indicates you wish a tcx file to be created
 1. `SaveLocalCopy` - true indicates that you wish these files to the [OutputDirectory](#app-config)
+1. `IncludeTimeInHRZones` - Only use this if you are unable to configure your Max HR on Garmin Connect.  When set to True, P2G will attempt to capture the time spent in each HR Zone per the data returned by Peloton. This is only captured in FIT files (not tcx).  On Garmin Connect, you will be able to view your `Time In Zones` bar chart which will accurately reflect the amount of time spent in each HR zone according to the data recorded by Peloton, however the Garmin Connect UI will not display the HR value ranges, just the Zone number.
+1. `IncludePowerInHRZones` - Only use this if you are unable to configure your FTP and Power Zones on Garmin Connect.  When set to True, P2G will attempt to capture the time spent in each Power Zone per the data returned by Peloton. This is only captured in FIT files (not tcx).  On Garmin Connect, you will be able to view your `Time In Zones` bar chart which will accurately reflect the amount of time spent in each Power zone according to the data recorded by Peloton, however the Garmin Connect UI will not display the Power value ranges, just the Zone number.
 
 ### Peloton Config
 ```
