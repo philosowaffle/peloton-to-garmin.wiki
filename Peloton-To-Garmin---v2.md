@@ -19,13 +19,14 @@
 1. Highly Configurable
 1. Docker-ized
 1. Syncs all available metric data from Peloton over to Garmin Connect
-1. Syncs laps and targets cadence when available
+1. Syncs laps and target cadence when available
+1. Synced workouts count towards Garmin Badges and Challenges
 1. OpenTelemetry for the data nerds (prometheus, structured logs, jaeger)
 
 ### Typical Usage
 1. You either manually start the application or have it running in the background polling Peloton for new workouts regularly
 1. In either scenario, when a new workout is found, the application fetches all of the relevant workout data from Peloton
-1. Based on your [configuration](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration#format-config), P2G to can save the raw data from Peloton as a JSON, TCX, and FIT files
+1. Based on your [configuration](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration#format-config), P2G can save the raw data from Peloton as JSON, TCX, and/or FIT files
 1. Based on your [configuration](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration#garmin-config), P2G can then automatically upload either the TCX or FIT file to Garmin Connect
 
 ### Data Synced
