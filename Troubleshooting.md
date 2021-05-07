@@ -1,6 +1,7 @@
 # Table of Contents
 1. [Docker syncHistory.json missing](#docker-syncHistory.json-missing)
 1. [My config file is not working](#my-config-file-is-not-working)
+1. [My HR/Power Zones are missing the range values](#my-zones-are-missing-the-range-values)
 
 
 
@@ -12,3 +13,6 @@
 1. Windows/Mac Executable - Ensure you config is saved in a file named `configuration.local.json` that is in the same directory as the executable.
 1. Docker - Ensure you are correctly passing in a config file named `configuration.local.json`
 1. Verify your config file is in valid json format.  You can copy paste the contents into [this online tool](https://jsonlint.com/?code=) to verify.
+# My Zones are missing the range values
+If your zone values are missing for either HR or Power you may have the [config values](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration#format-config) `IncludeTimeInHrZone` and/or `IncludeTimeInPowerZones` set to `true`.  In most cases, you will want to leave these as false and let Garmin calculate this data for you.  In the event that you do not have a Garmin device that allows you to set your Max HR or FTP values, then you can choose to set these two config values to `true`. However, the known side effect is that you will only see the Zone Number information in Garmin Connect, and not the actual Zone values.
+![Missing Zones Image](https://github.com/philosowaffle/peloton-to-garmin/blob/v2/images/logo/missing_zone_values.png?raw=true "Missing Zones Image")
