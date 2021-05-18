@@ -54,6 +54,7 @@ For the latest stable version download the windows zip from the [latest Release]
 1. Install [dotent 5.0 runtime](https://dotnet.microsoft.com/download/dotnet/5.0/runtime)
 1. Clone this repository or [download](https://github.com/philosowaffle/peloton-to-garmin/archive/v2.zip) a copy and unzip it.
 1. In the folder where you placed the code, find the file named `configuration.example.json`. Make a copy of it and name the copy `configuration.local.json`.
+1. Move `configuration.local.json` into the `src/PelotonToGarminConsole` dirctory.
 1. In a text editor of your choice, modify the file `configuration.local.json`
     1. In the [App config](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration#app-config) section, set `"PythonAndGUploadInstalled": true`
     1. Make other [config](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration) changes as needed
