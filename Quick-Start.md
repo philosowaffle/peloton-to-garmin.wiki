@@ -71,5 +71,5 @@ For the latest stable version download the windows zip from the [latest Release]
 ```
 1. Now you are ready to run the application with the following command:
 ```
-> dotnet run ./PelotonToGarminConsole/PelotonToGarminConsole.csproj
+> dotnet run ./src/PelotonToGarminConsole/PelotonToGarminConsole.csproj
 ```
