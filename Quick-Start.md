@@ -3,6 +3,7 @@
 1. [Windows](#windows)
 1. [Mac](#mac)
 1. [Source](#source) (Mac/Linux/Developers)
+1. [Latest Executable](#latest-executable)
 
 ## Docker
 ```diff
@@ -22,7 +23,7 @@ Folders will be created for `output` and `working`. `working` is where P2G works
 
 P2G provides a compiled executable you can download and run on your machine.
 
-For the latest stable version download the windows zip from the [latest Release](https://github.com/philosowaffle/peloton-to-garmin/releases).  For the latest development version download the windows zip directly from the [v2 branch](https://github.com/philosowaffle/peloton-to-garmin/tree/v2/dist).
+For the latest stable version download the windows zip from the [latest Release](https://github.com/philosowaffle/peloton-to-garmin/releases).  For the latest development version follow the instructions [here](#latest-executable).
 
 1. Unzip the folder
 1. For configuration, find the file named `configuration.local.json`
@@ -48,6 +49,13 @@ For the latest stable version download the windows zip from the [latest Release]
 ```
 1. In Finder find the application `PelotonToGarminConsole`
 1. Double click to run it
+
+Based on various Mac security permissions, it may not allow you to run the compiled application, in which case you will need to follow the instructions to run from [Source](#source).
+
+## Latest Executable
+1. Go to the [latest build actions](https://github.com/philosowaffle/peloton-to-garmin/actions/workflows/publish_distros.yml)
+1. Click on the first item in the list with a green checkmark, this will be the latest successful build.
+1. On the summary page, at the bottom you will see a section called `Artifacts` with various builds attached. Click on one of these builds to download for your operating system.
 
 ## Source
 1. Install [Python 3](https://www.python.org/downloads/) and pip
