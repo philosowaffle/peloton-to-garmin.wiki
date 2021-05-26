@@ -6,8 +6,8 @@
 ## Table of Contents
 * [Feature Overview](#features)
 * [Screenshots](#screenshots)
-* [Quick Start Guide](https://github.com/philosowaffle/peloton-to-garmin/wiki/Quick-Start)
-* [Configuration](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration)
+* [Install](https://github.com/philosowaffle/peloton-to-garmin/wiki/Quick-Start)
+* [Configure](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration)
 * [Migrating from v1 to v2](https://github.com/philosowaffle/peloton-to-garmin/wiki/Migrating-from-v1-to-v2)
 * [Troubleshooting](https://github.com/philosowaffle/peloton-to-garmin/wiki/Troubleshooting)
 * Development - WIP
