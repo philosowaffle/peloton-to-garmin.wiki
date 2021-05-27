@@ -146,7 +146,7 @@ Example Prometheus scraper config:
   "Observability": {
 
     "Serilog": {
-      "Using": [ "Serilog.Sinks.Console", "Serilog.Sinks.File", "Serilog.Sinks.Elasticsearch" ],
+      "Using": [ "Serilog.Sinks.Console", "Serilog.Sinks.File", "Serilog.Sinks.Elasticsearch", "Serilog.Sinks.Grafana.Loki" ],
       "MinimumLevel": "Debug",
       "WriteTo": [
         { "Name": "Console" },
@@ -164,7 +164,19 @@ Example Prometheus scraper config:
             "nodeUris": "http://192.168.1.95:9200",
             "indexFormat": "p2g-logs-{0:yyyy.MM.dd}"
           }
-        }
+        },
+        {
+          "Name": "GrafanaLoki",
+          "Args": {
+            "uri": "http://192.168.1.95:3100",
+            "textFormatter": "Serilog.Sinks.Grafana.Loki.LokiJsonTextFormatter, Serilog.Sinks.Grafana.Loki",
+            "labels": [
+              {
+                "key": "app",
+                "value": "p2g"
+              }
+            ]
+          }
       ]
     }
   }
