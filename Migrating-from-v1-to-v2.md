@@ -1,9 +1,10 @@
 Version 2 of P2G is a complete rewrite of Version 1 into dotnet. Version 2 has feature parity with Version 1 and additional new features. One of the key benefits of Version 2 over Version 1 is the ability to generate and upload FIT files. FIT files are able to capture more data than the TCX format used in Version 1.
 
+Version 2 will not interfere with your Version 1 install, so if anything doesn't work for you on V2, you can always return to using V1.
+
 # 1. Backup Your Current Config
 1. Navigate to where you currently have version 1 installed
 1. Rename the folder to something like `p2g_v1`
-1. Version 2 will not interfere with your Version 1 install, so if anything doesn't work for you on V2, you can always return to using V1.
 
 # 2. Download v2
 1. Follow the [Quick Start guide](https://github.com/philosowaffle/peloton-to-garmin/wiki/Quick-Start) to download and install P2G v2 for your system
