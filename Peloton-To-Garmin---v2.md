@@ -9,6 +9,7 @@
 * [Install](https://github.com/philosowaffle/peloton-to-garmin/wiki/Quick-Start)
 * [Configure](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration)
 * [Migrating from v1 to v2](https://github.com/philosowaffle/peloton-to-garmin/wiki/Migrating-from-v1-to-v2)
+* [Open Telemetry](https://github.com/philosowaffle/peloton-to-garmin/wiki/Open-Telemetry)
 * [Troubleshooting](https://github.com/philosowaffle/peloton-to-garmin/wiki/Troubleshooting)
 * Development - WIP
 
