@@ -4,6 +4,7 @@ P2G supports configuration via command line arguments, environment variables, an
 1. [Config File](#config-file)
 1. [Environment Variables](#environment-variables)
 1. [Command Line Args](#command-line-args)
+1. [Config Precedence](#confif-precedence)
 
 ## Quick Start
 
@@ -193,4 +194,13 @@ WIP
 
 ## Command Line Args
 WIP
+
+## Config Precedence
+The following defines the precedence in which config definitions are honored.  With the first item overriding any below it.
+
+1. Command Line
+1. Environment Variables
+1. Config File
+
+For example, if you defined your Peloton credentials ONLY in the Config file, then the Config file credentials will be used.  If you defined your credentials in both the Config file AND the Environment variables, then the Environment variable credentials will be used.  And if you defined credentials in all 3 methods (config, env, and command line), then the credentials provided via the command line will be used.
 
