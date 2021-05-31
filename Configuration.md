@@ -219,7 +219,7 @@ P2G_OBSERVABILITY__SERILOG__WRITETO__0__NAME="File"
 ```
 
 ## Command Line Args
-WIP
+All of the values defined in the `configuration.local.json` file can also be defined as command line arguments. This functionality is provided by the default dotnet [IConfiguration interface](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration/?view=aspnetcore-5.0#command-line).
 
 ## Config Precedence
 The following defines the precedence in which config definitions are honored.  With the first item overriding any below it.
