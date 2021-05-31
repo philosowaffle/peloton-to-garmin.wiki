@@ -1,3 +1,5 @@
+Got a question that isn't answered here? Head on over to the [discussion forum](https://github.com/philosowaffle/peloton-to-garmin/discussions) to get more help.
+
 # Table of Contents
 1. [Docker syncHistory.json missing](#docker-syncHistory.json-missing)
 1. [My config file is not working](#my-config-file-is-not-working)
