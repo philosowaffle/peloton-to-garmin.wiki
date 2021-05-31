@@ -190,7 +190,33 @@ Example Prometheus scraper config:
 More detailed information about configuring Logging can be found on the [Serilog Config Repo](https://github.com/serilog/serilog-settings-configuration#serilogsettingsconfiguration--).
 
 ## Environment Variables
-WIP
+All of the values defined in the `configuration.local.json` file can also be defined as Environment variables. This functionality is provided by the default dotnet [IConfiguration interface](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration/?view=aspnetcore-5.0#environment-variables).  The variables use the following convention (note the use of both single and double underscore):
+
+```
+P2G_CONFIGSECTION__CONFIGPROPERTY=value
+```
+
+Simple Example for the [App config section](#app-config).
+```
+P2G_APP__OUTPUTDIRECTORY
+P2G_APP__WORKINGDIRECTORY
+P2G_APP__ENABLEPOLLING
+P2G_APP__POLLINGINTERVALSECONDS
+P2G_APP__PYTHONANDGUPLOADINSTALLED
+```
+
+For config sections that use arrays like [Peloton ExcludeWorkoutTypes](#peloton-config)
+```
+P2G_PELOTON__EXCLUDEWORKOUTTYPES__0="meditation"
+P2G_PELOTON__EXCLUDEWORKOUTTYPES__1="stretching"
+P2G_PELOTON__EXCLUDEWORKOUTTYPES__2="yoga"
+...and so on
+```
+
+For nested sections like the [Observability section](#observability-logs-config), continue to use the same naming convention of defining the entire json path using `__` double underscores, and 0 based indexing for array values.
+```
+P2G_OBSERVABILITY__SERILOG__WRITETO__0__NAME="File"
+```
 
 ## Command Line Args
 WIP
