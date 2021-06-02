@@ -184,7 +184,7 @@ Example Prometheus scraper config:
 }
 ```
 1. `Using` - a list of sinks you would like to configure.
-1. `MinimumLevel` - `Error`, `Debug`, `Information` The minimum level to write
+1. `MinimumLevel` - `[Verbose, Debug, Information, Warning, Error, Fatal]` The minimum level to write.
 1. `WriteTo` - define config for the various sinks you would like to write to
 
 More detailed information about configuring Logging can be found on the [Serilog Config Repo](https://github.com/serilog/serilog-settings-configuration#serilogsettingsconfiguration--).
