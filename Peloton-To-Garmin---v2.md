@@ -1,5 +1,3 @@
-# [WIP]
-
 ![Peloton To Garmin Banner](https://github.com/philosowaffle/peloton-to-garmin/blob/master/images/logo/readme_banner.png?raw=true "Peloton to Garmin Banner")
 ## Table of Contents
 * [Feature Overview](#features)
