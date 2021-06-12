@@ -1,8 +1,6 @@
 # [WIP]
-```diff
-- TODO - will need to update image urls to point to master on official release.
-```
-![Peloton To Garmin Banner](https://github.com/philosowaffle/peloton-to-garmin/blob/v2/images/logo/readme_banner.png?raw=true "Peloton to Garmin Banner")
+
+![Peloton To Garmin Banner](https://github.com/philosowaffle/peloton-to-garmin/blob/master/images/logo/readme_banner.png?raw=true "Peloton to Garmin Banner")
 ## Table of Contents
 * [Feature Overview](#features)
 * [Screenshots](#screenshots)
@@ -42,15 +40,15 @@ Currently P2G syncs a host of metrics from Peloton including but not limited to:
 ## Screenshots
 
 **Converted and imported Cycling Workout**
-![Example Cycling Workout](https://github.com/philosowaffle/peloton-to-garmin/blob/v2/images/example_cycle.png?raw=true "Example cycling workout")
+![Example Cycling Workout](https://github.com/philosowaffle/peloton-to-garmin/blob/master/images/example_cycle.png?raw=true "Example cycling workout")
 
 **Converted and imported Cycling Workout Stats View**
-![Example Cycling Workout Stats](https://github.com/philosowaffle/peloton-to-garmin/blob/v2/images/example_cycle02.png?raw=true "Example cycling workout stats")
+![Example Cycling Workout Stats](https://github.com/philosowaffle/peloton-to-garmin/blob/master/images/example_cycle02.png?raw=true "Example cycling workout stats")
 
 **Example Cadence Targets**
 When cadence targets are available, they will show up on Garmin and a Lap will be created for each target change.
-![Example Cycling Cadence Targets](https://github.com/philosowaffle/peloton-to-garmin/blob/v2/images/cadence_target.png?raw=true "Example cycling cadence target")
+![Example Cycling Cadence Targets](https://github.com/philosowaffle/peloton-to-garmin/blob/master/images/cadence_target.png?raw=true "Example cycling cadence target")
 
 **Example Laps**
 If no cadence targets are provided but workout segments exist (warmup, ride, cooldown) then a Lap will be created for each workout segment.
-![Example Cycling Cadence Targets](https://github.com/philosowaffle/peloton-to-garmin/blob/v2/images/example_laps.png?raw=true "Example cycling cadence target")
+![Example Cycling Cadence Targets](https://github.com/philosowaffle/peloton-to-garmin/blob/master/images/example_laps.png?raw=true "Example cycling cadence target")
