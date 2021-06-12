@@ -4,6 +4,7 @@ Got a question that isn't answered here? Head on over to the [discussion forum](
 1. [Docker syncHistory.json missing](#docker-syncHistory.json-missing)
 1. [My config file is not working](#my-config-file-is-not-working)
 1. [My HR/Power Zones are missing the range values](#my-zones-are-missing-the-range-values)
+1. [Where can I find V1](#where-can-I-find-v1)
 
 
 
@@ -17,4 +18,7 @@ Got a question that isn't answered here? Head on over to the [discussion forum](
 1. Verify your config file is in valid json format.  You can copy paste the contents into [this online tool](https://jsonlint.com/?code=) to verify.
 # My Zones are missing the range values
 If your zone values are missing for either HR or Power you may have the [config values](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration#format-config) `IncludeTimeInHrZone` and/or `IncludeTimeInPowerZones` set to `true`.  In most cases, you will want to leave these as false and let Garmin calculate this data for you.  In the event that you do not have a Garmin device that allows you to set your Max HR or FTP values, then you can choose to set these two config values to `true`. However, the known side effect is that you will only see the Zone Number information in Garmin Connect, and not the actual Zone values. Your Peloton FTP is also captured on Garmin Connect with the workout, so you can calculate the exact zone watt values if needed.
-![Missing Zones Image](https://github.com/philosowaffle/peloton-to-garmin/blob/v2/images/missing_zone_values.png?raw=true "Missing Zones Image")
+![Missing Zones Image](https://github.com/philosowaffle/peloton-to-garmin/blob/master/images/missing_zone_values.png?raw=true "Missing Zones Image")
+
+# Where Can I Find V1
+You can always find the latest version of V1 [here](https://github.com/philosowaffle/peloton-to-garmin/tree/v1).  The latest docker image for V1 has moved to `philosowaffle/peloton-to-garmin:v1-latest`
