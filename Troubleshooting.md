@@ -1,6 +1,7 @@
 Got a question that isn't answered here? Head on over to the [discussion forum](https://github.com/philosowaffle/peloton-to-garmin/discussions) to get more help.
 
 # Table of Contents
+1. [Garmin Upload Not Working](#garmin-upload-not-working)
 1. [Docker syncHistory.json missing](#docker-syncHistory.json-missing)
 1. [My config file is not working](#my-config-file-is-not-working)
 1. [My HR/Power Zones are missing the range values](#my-zones-are-missing-the-range-values)
@@ -9,6 +10,11 @@ Got a question that isn't answered here? Head on over to the [discussion forum](
 
 
 ***
+# Garmin Upload Not Working
+The Garmin upload feature is provided to us by a 3rd party library [garmin-uploader](https://github.com/La0/garmin-uploader).  Garmin does not provide an official way to upload workouts, but this library has found a way by mimicking the browser. However, from time to time Garmin will make auth changes that will break this tools ability to authenticate with Garmin.  This typically requires `garmin-uploader` to make fixes in order to handle the new Garmin changes.
+
+Sometimes, auth failures with Garmin are only temporary. For this reason, a failure to upload will not kill your sync job. Instead, P2G will stage the files and try to upload them again on the next sync interval. You can also always manually upload your files, you do not need to worry about duplicates.
+
 # Docker syncHistory.json missing
 1. By default the `syncHistory.json` file is written to `/app/syncHistory.json` in the container.  
 1. If you wish to have access to this file so that you can modify it, then in your `configuration.local.json` [App](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration#app-config) section set `"SyncHistoryDbPath": "./output/syncHistory.json"`.  If the file does not exist in this location, it will be created on first run.
