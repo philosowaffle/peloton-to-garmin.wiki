@@ -10,9 +10,9 @@
 + The preferred installation method.
 ```
 
-You can find both the latest development and released images on [Docker Hub](https://hub.docker.com/r/philosowaffle/peloton-to-garmin).  An example docker compose file can be found [here](https://github.com/philosowaffle/peloton-to-garmin/blob/v2/docker-compose.yaml). You can personalize your [configuration](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration) by modifying the `configuration.local.json` file.
+You can find both the latest development and released images on [Docker Hub](https://hub.docker.com/r/philosowaffle/peloton-to-garmin).  An example docker compose file can be found [here](https://github.com/philosowaffle/peloton-to-garmin/blob/master/docker-compose.yaml). You can personalize your [configuration](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration) by modifying the `configuration.local.json` file.
 
-1. Create a docker-compose.yaml that matches the [example](https://github.com/philosowaffle/peloton-to-garmin/blob/v2/docker-compose.yaml)
+1. Create a docker-compose.yaml that matches the [example](https://github.com/philosowaffle/peloton-to-garmin/blob/master/docker-compose.yaml)
 1. In the same directory create a `configuration.local.json` file that matches the [example config](https://github.com/philosowaffle/peloton-to-garmin/blob/v2/configuration.example.json)
 1. Make additional changes to the config as needed
 1. `docker compose up -d`
@@ -44,7 +44,7 @@ Please follow the instructions for running from [Source](#source).
 ## Source
 1. Install [Python 3](https://www.python.org/downloads/) and pip
 1. Install [dotent 5.0 runtime](https://dotnet.microsoft.com/download/dotnet/5.0/runtime)
-1. Clone this repository or [download](https://github.com/philosowaffle/peloton-to-garmin/archive/v2.zip) a copy and unzip it.
+1. Clone this repository or [download](https://github.com/philosowaffle/peloton-to-garmin/archive/master.zip) a copy and unzip it.
 1. In the folder where you placed the code, find the file named `configuration.example.json`. Make a copy of it and name the copy `configuration.local.json`.
 1. Move `configuration.local.json` into the `src/PelotonToGarminConsole` dirctory.
 1. In a text editor of your choice, modify the file `configuration.local.json`
