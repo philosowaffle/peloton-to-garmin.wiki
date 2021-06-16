@@ -6,4 +6,4 @@ P2G supports publishing Open Telemetry metrics.  These metrics can be setup and 
 
 P2G also provides a sample Grafana dashboard which can be found in the repo.
 
-![Example Grafana Dashboard](https://github.com/philosowaffle/peloton-to-garmin/blob/v2/images/grafan_dashboard.png?raw=true "Example Grafana dashboard")
+![Example Grafana Dashboard](https://github.com/philosowaffle/peloton-to-garmin/blob/master/images/grafan_dashboard.png?raw=true "Example Grafana dashboard")
