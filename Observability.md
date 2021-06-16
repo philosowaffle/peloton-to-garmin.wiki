@@ -6,4 +6,10 @@ P2G supports publishing Open Telemetry metrics.  These metrics can be setup and 
 
 P2G also provides a sample Grafana dashboard which can be found in [here](https://github.com/philosowaffle/peloton-to-garmin/tree/master/grafana).
 
+The dashboard assumes you have the following datasources setup but can be easily modified to meet your needs:
+
+* Prometheus
+* Loki
+* If running as a docker image a [docker metrics exporter](https://hub.docker.com/r/prom/container-exporter/)
+
 ![Example Grafana Dashboard](https://github.com/philosowaffle/peloton-to-garmin/blob/master/images/grafana_dashboard.png?raw=true "Example Grafana dashboard")
