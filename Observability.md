@@ -4,6 +4,6 @@ P2G supports publishing Open Telemetry metrics.  These metrics can be setup and 
 * **Metrics** via Prometheus. Metrics ae exposed on a standard `/metrics` endpoint and the port is configurable.
 * **Traces** via Jaeger.  Traces can be collected via an agent of your choice. Some options include Jaeger Agent/Jaeger Query, or Grafana Tempo.
 
-P2G also provides a sample Grafana dashboard which can be found in the repo.
+P2G also provides a sample Grafana dashboard which can be found in [here](https://github.com/philosowaffle/peloton-to-garmin/tree/master/grafana).
 
 ![Example Grafana Dashboard](https://github.com/philosowaffle/peloton-to-garmin/blob/master/images/grafana_dashboard.png?raw=true "Example Grafana dashboard")
