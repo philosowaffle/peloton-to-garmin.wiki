@@ -40,7 +40,7 @@ A full example configuration file is provided [here](https://github.com/philosow
 1. `SyncHistoryDbPath` - The path to the `syncHistory.json` file. This is the file that saves your sync history which can be used to avoid attempting to upload duplicates.
 1. `EnablePolling` - True if you wish P2G to run continuously and poll Peloton for new workouts.
 1. `PollingIntervalSeconds` - The polling interval in seconds. Be warned, that setting this to a frequency of hourly or less may get you flagged by Peloton as a bad actor and they may reset your password.
-1. `PythonAndGUploadInstalled` - Whether or not Python3 and the [garmin-uploader](https://github.com/La0/garmin-uploader) are already installed on your machine.  If you are running the Docker container, set this value to `true`. If you are running one of the pre-compiled distributions and don't know anything about python/garmin-uploader, then don't worry and set this value to `false`.
+1. `PythonAndGUploadInstalled` - [DEPRECATED] Switch to [Garmin.UploadStrategy](#garmin-config)
 
 ### Format Config
 ```
@@ -90,7 +90,8 @@ A full example configuration file is provided [here](https://github.com/philosow
     "Email": "garmin@gmail.com",
     "Password": "garmin",
     "Upload": false,
-    "FormatToUpload": "fit"
+    "FormatToUpload": "fit",
+    "UploadStrategy": 0
   }
 }
 ```
@@ -98,6 +99,10 @@ A full example configuration file is provided [here](https://github.com/philosow
 - `Password` - Your Garmin password used to sign in
 - `Upload` - true indicates you wish downloaded workouts to be automatically uploaded to Garmin for you.
 - `FormatToUpload` - `fit` or `tcx` You can only choose one format to upload.  Ensure that the format you specify here has been enabled in the [format config section](#format-config)
+- `UploadStrategy` - Allows configuring different upload strategies for syncing with Garmin.
+  - `0 - PythonAndGuploadInstalledLocally` - You can use this strategy if Python3 and the [garmin-uploader](https://github.com/La0/garmin-uploader) are already installed on your machine.  This means you have either manually installed these dependencies or you are using the Docker container which has these dependencies available.
+  - `1 - WindowsExeBundledPython` - If you are running the windows exe you can use this or 2.
+  - `2 - NativeImplV1` - Experimental upload strategy you can test out if 0 or 1 are not working for you.
 
 ### Observability Prometheus Config
 ```
