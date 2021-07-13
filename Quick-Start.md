@@ -37,7 +37,7 @@ For the latest stable version download the windows zip from the [latest Release]
 Please follow the instructions for running from [Source](#source).
 
 ## Latest Executable
-1. Go to the [latest build actions](https://github.com/philosowaffle/peloton-to-garmin/actions/workflows/publish_distros.yml)
+1. Go to the [latest build actions](https://github.com/philosowaffle/peloton-to-garmin/actions/workflows/publish_distros_latest.yml)
 1. Click on the first item in the list with a green checkmark, this will be the latest successful build.
 1. On the summary page, at the bottom you will see a section called `Artifacts` with various builds attached. Click on one of these builds to download for your operating system.
 
