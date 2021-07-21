@@ -17,7 +17,7 @@ When you use P2G to convert a workout a default device will be associated with t
 # 3. Configure P2G to use the device info file
 1. Move your prepared `deviceInfo.xml` file so that it is in your P2G folder
 1. Open your `configuration.local.json` file
-1. Configure the [Garmin.DeviceInfoPath]() setting with the fully qualified or relative path to your `deviceInfo.xml` file.  If you are using Docker, ensure you have mounted the file so it will be available in the container.
+1. Configure the [Format.DeviceInfoPath](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration#format-config) setting with the fully qualified or relative path to your `deviceInfo.xml` file.  If you are using Docker, ensure you have mounted the file so it will be available in the container.
 
 # 4. Done!
 Your future workouts will now show the device info you configured. :)
