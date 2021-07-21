@@ -31,7 +31,8 @@ A full example configuration file is provided [here](https://github.com/philosow
     "SyncHistoryDbPath": "./syncHistory.json",
     "EnablePolling": true,
     "PollingIntervalSeconds": 86400,
-    "PythonAndGUploadInstalled": true
+    "PythonAndGUploadInstalled": true,
+    "CloseWindowOnFinish": false
   }
 }
 ```
@@ -41,6 +42,7 @@ A full example configuration file is provided [here](https://github.com/philosow
 1. `EnablePolling` - True if you wish P2G to run continuously and poll Peloton for new workouts.
 1. `PollingIntervalSeconds` - The polling interval in seconds. Be warned, that setting this to a frequency of hourly or less may get you flagged by Peloton as a bad actor and they may reset your password.
 1. `PythonAndGUploadInstalled` - [DEPRECATED] Switch to [Garmin.UploadStrategy](#garmin-config)
+1. `CloseWindowOnFinish` - `true` if you wish the console window to close automatically when the program finishes. Not that if you have Polling enabled the program will never 'finish' as it remains active to poll regularly.
 
 ### Format Config
 ```
