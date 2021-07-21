@@ -97,4 +97,4 @@ LogLevel = INFO
 PauseOnFinish = true
 ```
 
-1. Not carried forward to V2
+1. [App.CloseWindowOnFinish](https://github.com/philosowaffle/peloton-to-garmin/wiki/Configuration#app-config) - In V2 P2G will leave the console open by default giving you a chance to read any log output before manually closing the window. If you would like the window to close automatically on finish then you can set CloseWindowOnFinish to true.
